@@ -1,25 +1,25 @@
 val circeVersion = "0.14.17"
-val doobieVersion = "1.0.0-RC13"
+val doobieVersion = "1.0.0-RC14"
 val fs2DataVersion = "1.14.1"
 val http4sOtel4sMiddlewareVersion = "0.20.1"
-val http4sVersion = "0.23.38"
+val http4sVersion = "0.23.39"
 val log4catsVersion = "2.8.0"
-val logbackVersion = "1.6.6"
+val logbackVersion = "1.6.7"
 val openTelemetryLogbackAppenderVersion = "2.19.0-alpha"
-val openTelemetryVersion = "1.67.0"
+val openTelemetryVersion = "1.68.0"
 val otel4sExperimentalVersion = "0.11.0"
 val otel4sVersion = "1.2.0"
 val pebbleScalaVersion = "1.1.6"
 val sqliteJdbcVersion = "3.54.1.0"
 val typelevelScalafixVersion = "0.6.0"
-val weaverVersion = "0.13.0"
+val weaverVersion = "0.13.1"
 
 lazy val root = (project in file("."))
   .settings(
     organization := "com.l7r7",
     name := "loc-counter",
     version := "0.0.1-SNAPSHOT",
-    scalaVersion := "3.10.0",
+    scalaVersion := "3.10.1",
     Compile / run / fork := true,
     crossTarget := target.value / "scala",
     scalafixOnCompile := true,
